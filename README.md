@@ -205,7 +205,7 @@ autronicas-inventory-system/
 
 ## Production Deployment
 
-For production deployment instructions, see [PRODUCTION_DEPLOYMENT.md](PRODUCTION_DEPLOYMENT.md)
+For production deployment instructions, see [PRODUCTION_CHECKLIST.md](PRODUCTION_CHECKLIST.md)
 
 ## Security Notes
 
