@@ -1,0 +1,35 @@
+# Dependencies
+vendor/
+node_modules/
+
+# Configuration files with sensitive data
+config.php
+.env
+.env.local
+.env.production
+
+# Logs
+logs/
+*.log
+
+# Build outputs
+frontend/build/
+frontend/dist/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Composer
+composer.lock
+
+# Temporary files
+*.tmp
+*.temp
